@@ -2,7 +2,7 @@
 
 ## Estructura de carpetas
 
-
+```
 Proyecto_MiniGolf_Talde_4/
 ├── Assets/
 ├── Nivel_1/
@@ -26,7 +26,7 @@ Proyecto_MiniGolf_Talde_4/
 │   ├── HTML/
 │   └── JS/
 └── index.html
-
+```
 
 - **Assets/**: recursos compartidos del proyecto.
 - **Nivel_1 – Nivel_5/**: una carpeta por nivel, cada una con sus subcarpetas `CSS/` (estilos), `HTML/` (páginas) y `JS/` (lógica).
